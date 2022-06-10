@@ -1,4 +1,4 @@
-# 
+# Deliverable 
 
 [Issues](https://github.com/AnilMertTuremis/bounswe573-2022/issues)
 
@@ -9,3 +9,7 @@
 [Project Plan](https://github.com/AnilMertTuremis/bounswe573-2022/blob/main/deliverables/Project_plan.pdf)
 
 [Mockup Screens](https://github.com/AnilMertTuremis/bounswe573-2022/blob/main/deliverables/Mockup-Screens.pdf)
+
+[Deployment URI](https://clownfish-app-fsimf.ondigitalocean.app/quora/)
+
+[Final Report](https://github.com/AnilMertTuremis/bounswe573-2022/blob/main/deliverables/Swe573%202022%20Spring%20-%20Final%20Project_An%C4%B1lMertTuremis.docx)
